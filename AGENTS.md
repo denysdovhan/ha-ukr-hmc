@@ -217,6 +217,7 @@ times.
 
 ## Workflow
 
+- The root `.python-version` selects Python for local tooling and GitHub Actions.
 - Dependencies live in `pyproject.toml` and `uv.lock`; use `uv` and the repository
   scripts rather than ad hoc environments.
 - Keep the public repository lockfile on public PyPI sources. Check for private or
